@@ -1,0 +1,11 @@
+,0
+tenure,1.2838216680408554
+MonthlyCharges,0.9414587305392881
+InternetService_Fiber optic,0.7516030418602272
+TotalCharges,0.6580479652124948
+Contract_Two year,0.6401765119554409
+Contract_One year,0.3262740525970692
+StreamingTV_Yes,0.2672887736016779
+StreamingMovies_Yes,0.2648544398196191
+MultipleLines_Yes,0.20444548035045365
+PaymentMethod_Electronic check,0.17702209588461515

@@ -1,0 +1,12 @@
+Optimal Threshold: 0.62
+Accuracy: 0.7746979388770433
+ROC-AUC: 0.8351978299020039
+
+              precision    recall  f1-score   support
+
+           0       0.88      0.80      0.84      1033
+           1       0.56      0.70      0.62       374
+
+    accuracy                           0.77      1407
+   macro avg       0.72      0.75      0.73      1407
+weighted avg       0.80      0.77      0.78      1407
